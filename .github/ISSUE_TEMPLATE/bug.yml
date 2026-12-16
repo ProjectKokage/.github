@@ -1,0 +1,53 @@
+name: 不具合を報告 / Bug report
+description: 思ったとおりに動かないときに使います。 / Something does not work as expected.
+title: "[不具合報告] "
+labels: ["bug"]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: 使った端末 / Device
+      description: 必ず書いてください。 / Required.
+      placeholder: iPhone 15、Pixel 8、MacBook Air
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS のバージョン / OS version
+      description: 必ず書いてください。iPhone は端末の「設定 → 一般 → 情報」で見られます。ブラウザで使ったときは、ブラウザの名前も書いてください。 / Required. Add the browser if you used one.
+      placeholder: iOS 27
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: アプリやライブラリのバージョン / App or library version
+      description: アプリに「バージョン」の欄があれば、そこに出ます。なければ、iPhone は端末の「設定 → 一般 → iPhone ストレージ」、Android は端末の「設定 → アプリ」でこのアプリを選ぶと見られます。わからなければ空欄でかまいません。 / Leave empty if unknown.
+      placeholder: 1.3.2 (17)
+  - type: textarea
+    id: steps
+    attributes:
+      label: 何をしたか / Steps
+      description: 必ず書いてください。開いた画面と押したところを、順番に書いてください。 / Required.
+      placeholder: |
+        1. 設定画面を開く
+        2. いちばん下のボタンを押す
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 何が起きたか / What happened
+      description: 必ず書いてください。 / Required.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 本当はどうなってほしかったか / What you expected
+  - type: textarea
+    id: media
+    attributes:
+      label: スクリーンショット、画面収録、ログ / Screenshots, recordings, logs
+      description: ファイルを追加するか、ここに貼り付けてください。個人の情報が写っていないか、先に確かめてください。 / Check for personal information first.
