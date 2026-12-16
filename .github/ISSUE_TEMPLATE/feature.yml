@@ -14,9 +14,9 @@ body:
   - type: textarea
     id: why
     attributes:
-      label: 今どんなときに困るか / When it is a problem
+      label: 今どんなときに困るか / When does this get in your way?
   - type: textarea
     id: media
     attributes:
       label: スクリーンショットや参考になるもの / Screenshots or references
-      description: ファイルを追加するか、ここに貼り付けてください。個人の情報が写っていないか、先に確かめてください。 / Check for personal information first.
+      description: ファイルを追加するか、ここに貼り付けてください。個人の情報やパスワード、トークンが写っていないか、先に確かめてください。 / Check for personal information, passwords or tokens first.

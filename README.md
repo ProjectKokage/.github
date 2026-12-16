@@ -13,3 +13,7 @@ Blank issues stay available. A repository that adds its own
 sets must exist in this repository and in every repository that uses the
 form. GitHub enforces `required` fields only in public repositories, so each
 required field also says so in its description.
+
+This repository must stay public. GitHub reads default files only from a
+public `.github` repository, so making it private removes the forms from
+every repository.
