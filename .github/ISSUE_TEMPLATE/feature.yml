@@ -1,0 +1,22 @@
+name: 要望を伝える / Feature request
+description: ほしい機能や、変えてほしいところを書きます。 / Ask for a new feature or a change.
+title: "[要望] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: ほしいこと / What you want
+      description: 必ず書いてください。 / Required.
+      placeholder: 一覧を日付の新しい順に並べ替えたい
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 今どんなときに困るか / When does this get in your way?
+  - type: textarea
+    id: media
+    attributes:
+      label: スクリーンショットや参考になるもの / Screenshots or references
+      description: ファイルを追加するか、ここに貼り付けてください。個人の情報やパスワード、トークンが写っていないか、先に確かめてください。 / Check for personal information, passwords or tokens first.
